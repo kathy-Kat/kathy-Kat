@@ -2,7 +2,7 @@
   <img src="banner.jpg" alt="Catherine Maponya, Junior BI / Data Analyst. Data, made useful." width="100%">
 </p>
 
-<p align="center">🎓 BSc Mathematics &amp; Information Systems</p>
+<p align="center">🎓 <strong>BSc Mathematics &amp; Information Systems</strong></p>
 
 <p align="center">
   <a href="https://cathymaps.co.za"><img src="https://img.shields.io/badge/Portfolio-cathymaps.co.za-5b2cff?style=for-the-badge" alt="Portfolio website"></a>
