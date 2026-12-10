@@ -21,9 +21,11 @@
 - I turn raw data into clear dashboards and reports that help people make decisions.
 - I work across the full path: cleaning and querying data in SQL, modelling it, then presenting it in Power BI or Looker Studio.
 - I'm looking for **Junior BI / Data Analyst, BI / SQL Developer, BI Administrator** or **Data & Insights** roles.
+<br>
 
 ## Featured projects
 
+<!-- Shows table of Power BI/ Looker studio dashboards -->
 ### Dashboards
 
 <table>
@@ -57,6 +59,9 @@
   </tr>
 </table>
 
+<br>
+
+<!-- Shows table of SQL projects -->
 ### SQL analysis
 
 | Project | What it does | Tools |
@@ -65,7 +70,9 @@
 | [**Regional Sales SQL Analysis**](https://github.com/kathy-Kat/Modern-Data-Stack-Projects-Power-BI-SQL-Snowflake-ETL-/tree/main/SQL/PROJECTS/Project_01) | Exploration, cleaning and data quality checks on an e-commerce sales dataset, applying ETL concepts. | PostgreSQL |
 
 <p align="center"><a href="https://cathymaps.co.za/projects.html"><b>See all projects with full write-ups →</b></a></p>
+<br>
 
+<!-- Shows table of websites i've built -->
 ## Websites I've built
 
 I also design, build and deploy websites from scratch.
@@ -105,6 +112,9 @@ I also design, build and deploy websites from scratch.
   </tr>
 </table>
 
+<br>
+
+<!-- List of my skills -->
 ## Tech stack
 
 <h3 align="center">📊 BI & Visualisation</h3>
@@ -141,7 +151,7 @@ I also design, build and deploy websites from scratch.
   <img src="https://img.shields.io/badge/GitHub-6E7681?style=flat-square&logo=github&logoColor=white" alt="GitHub">
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square" alt="VS Code">
 </p>
-
+<br>
 
 ---
 
