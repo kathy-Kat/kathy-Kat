@@ -28,9 +28,11 @@
 </p>
 
 <p align="center">
-  <b>SQL work:</b>
-  <a href="https://github.com/kathy-Kat/Car-Sales-Data-Analysis">Car Sales Data Analysis</a> <sub>(MySQL → Power BI)</sub> ·
-  <a href="https://github.com/kathy-Kat/Modern-Data-Stack-Projects-Power-BI-SQL-Snowflake-ETL-/tree/main/SQL/PROJECTS/Project_01">Regional Sales SQL Analysis</a> <sub>(PostgreSQL)</sub><br>
+  <b>SQL work:</b> <br>
+  <a href="https://github.com/kathy-Kat/Car-Sales-Data-Analysis">Car Sales Data Analysis</a> <sub>(MySQL → Power BI)</sub> <br>
+  <a href="https://github.com/kathy-Kat/Modern-Data-Stack-Projects-Power-BI-SQL-Snowflake-ETL-/tree/main/SQL/PROJECTS/Project_01">Regional Sales SQL Analysis</a> <sub>(PostgreSQL)</sub>
+  
+  <br>
   <a href="https://cathymaps.co.za/projects.html"><b>See all projects with full write-ups →</b></a>
 </p>
 <br>
