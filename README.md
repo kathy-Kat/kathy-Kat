@@ -15,6 +15,14 @@
 </p>
 <br>
 
+<!-- Toolbox -->
+## Toolbox
+
+<p align="center">
+  <img src="toolbox.png" alt="BI and visualisation: Power BI, DAX, Looker Studio, Tableau, Excel, Google Sheets. Databases and SQL: SQL, PostgreSQL, MySQL, Snowflake. Code and platforms: Python, Jupyter, Databricks. Web and tools: HTML, CSS, JavaScript, Git, GitHub, VS Code." width="100%">
+</p>
+<br>
+
 <!-- Featured dashboards: each card links to its repository -->
 ## Featured work
 
@@ -51,14 +59,8 @@ I also design, build and deploy websites from scratch.
 </p>
 <br>
 
-<!-- Toolbox -->
-## Toolbox
 
-<p align="center">
-  <img src="toolbox.png" alt="BI and visualisation: Power BI, DAX, Looker Studio, Tableau, Excel, Google Sheets. Databases and SQL: SQL, PostgreSQL, MySQL, Snowflake. Code and platforms: Python, Jupyter, Databricks. Web and tools: HTML, CSS, JavaScript, Git, GitHub, VS Code." width="100%">
-</p>
-<br>
-
+<!-- Contact informtion at the bottom page -->
 ---
 
 <p align="center">
