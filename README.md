@@ -123,16 +123,31 @@
 
 <p align="center"><strong>PREVIEW</strong></p>
 
-<p align="center">
-  <img src="websites.png" width="96%" alt="Four websites: Cathy Maps, Pin & Plate, Screen/Time: Doomsday and Katli Writes">
-</p>
-
-<p align="center">
-  <a href="https://cathymaps.co.za">Cathy Maps</a> <sub>(<a href="https://github.com/kathy-Kat/cathy-maps">code</a>)</sub> ·
-  <a href="https://pinandplate.netlify.app">Pin &amp; Plate</a> <sub>(<a href="https://github.com/kathy-Kat/Pin-and-Plate">code</a>)</sub> ·
-  <a href="https://doomsday-cinema.netlify.app">Screen/Time: Doomsday</a> <sub>(<a href="https://github.com/kathy-Kat/doomsday-cinema.">code</a>)</sub> ·
-  <a href="https://katliwrites.netlify.app">Katli Writes</a>
-</p>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://cathymaps.co.za"><img src="site-cathy-maps.png" width="380" alt="Cathy Maps: data and BI portfolio"></a><br>
+      <a href="https://cathymaps.co.za"><img src="https://img.shields.io/badge/Live_site-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live site"></a>
+      <a href="https://github.com/kathy-Kat/cathy-maps"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://pinandplate.netlify.app"><img src="site-pin-and-plate.png" width="380" alt="Pin & Plate: Gauteng restaurant guide"></a><br>
+      <a href="https://pinandplate.netlify.app"><img src="https://img.shields.io/badge/Live_site-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live site"></a>
+      <a href="https://github.com/kathy-Kat/Pin-and-Plate"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://doomsday-cinema.netlify.app"><img src="site-doomsday.png" width="380" alt="Screen/Time: Doomsday: concept movie-night planner"></a><br>
+      <a href="https://doomsday-cinema.netlify.app"><img src="https://img.shields.io/badge/Live_site-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live site"></a>
+      <a href="https://github.com/kathy-Kat/doomsday-cinema."><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://katliwrites.netlify.app"><img src="site-katli-writes.png" width="380" alt="Katli Writes: personal journal"></a><br>
+      <a href="https://katliwrites.netlify.app"><img src="https://img.shields.io/badge/Live_site-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live site"></a>
+    </td>
+  </tr>
+</table>
 
 <hr>
 
@@ -144,6 +159,7 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=kathy-Kat&theme=aura" alt="GitHub streak" />
 </p>
 
+<br>
 
 ---
 
@@ -152,8 +168,6 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=3000&color=F2C811&center=true&vCenter=true&width=800&lines=Building+Power+BI+dashboards+people+actually+use;Answering+business+questions+with+SQL;Modelling+data+in+Snowflake;Working+toward+a+Junior+BI+%2F+Data+Analyst+role" alt="Current focus" />
 </p>
-
-<br>
 
 ## 🎯 Career Goal
 
