@@ -144,11 +144,6 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=kathy-Kat&theme=aura" alt="GitHub streak" />
 </p>
 
-<br>
-
-![Contribution snake](https://raw.githubusercontent.com/kathy-Kat/kathy-Kat/output/github-contribution-grid-snake.svg)
-
-<br>
 
 ---
 
