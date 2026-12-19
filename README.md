@@ -99,6 +99,13 @@
   <img src="https://img.shields.io/badge/ETL-1F7A8C?style=flat" />
 </p>
 
+<p align="center"><strong>PREVIEW</strong></p>
+
+<p align="center">
+  <a href="https://github.com/kathy-Kat/Modern-Data-Stack-Projects-Power-BI-SQL-Snowflake-ETL-/tree/main/SQL/PROJECTS/Project_01"><img src="card-sql-regional.png" width="48%" alt="Regional Sales SQL Analysis: revenue, profit and units by region in PostgreSQL"></a>
+  <a href="https://github.com/kathy-Kat/Car-Sales-Data-Analysis"><img src="card-car-sales.png" width="48%" alt="Car Sales Data Analysis: top manufacturers by sales in MySQL"></a>
+</p>
+
 <hr>
 
 <h2 align="center">🌐 Websites I've Built 🌐</h2>
@@ -136,6 +143,10 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=kathy-Kat&theme=aura" alt="GitHub streak" />
 </p>
+
+<br>
+
+![Contribution snake](https://raw.githubusercontent.com/kathy-Kat/kathy-Kat/output/github-contribution-grid-snake.svg)
 
 <br>
 
