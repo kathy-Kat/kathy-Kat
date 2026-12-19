@@ -139,10 +139,6 @@
 
 <br>
 
-![Contribution snake](https://raw.githubusercontent.com/kathy-Kat/kathy-Kat/output/github-contribution-grid-snake.svg)
-
-<br>
-
 ---
 
 <h2 align="center">📍 Current Focus</h2>
