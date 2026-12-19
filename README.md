@@ -153,6 +153,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=3000&color=F2C811&center=true&vCenter=true&width=800&lines=Building+Power+BI+dashboards+people+actually+use;Answering+business+questions+with+SQL;Modelling+data+in+Snowflake;Working+toward+a+Junior+BI+%2F+Data+Analyst+role" alt="Current focus" />
 </p>
 
+<br>
+
 ## 🎯 Career Goal
 
 I'm looking for **Junior BI / Data Analyst**, **BI / SQL Developer**, **BI Administrator** or **Data &amp; Insights** roles, where I can turn raw data into reporting that people trust and act on.
