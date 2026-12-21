@@ -159,9 +159,9 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=kathy-Kat&theme=aura" alt="GitHub streak" />
 </p>
 
+
 <br>
 
----
 
 <h2 align="center">📍 Current Focus</h2>
 
